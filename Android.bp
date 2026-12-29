@@ -166,10 +166,7 @@ cc_library_shared {
         "libtinyalsa",
         "libtinycompress",
         "libutilscallstack",
-    ] + select(soong_config_variable("ANDROID", "target_board_platform"), {
-        "kalama": ["libPeripheralStateUtils"],
-        default: [],
-    }),
+    ],
 }
 
 cc_library_shared {
